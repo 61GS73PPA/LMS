@@ -1,14 +1,14 @@
 {
   "competitionName": "Kony365",
-  "round": 8,
+  "round": 13,
   "players": [
     {
       "name": "Kony",
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 18,
+          "gameweek": 12,
+          "teamId": 7,
           "result": "loss"
         }
       ],
@@ -20,17 +20,18 @@
     },
     {
       "name": "Hayter",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 15,
+          "gameweek": 12,
+          "teamId": 19,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 19,
-          "result": "loss"
+          "gameweek": 13,
+          "teamId": 7,
+          "result": "pending",
+          "viaWheel": true
         }
       ],
       "icon": "\u26bd",
@@ -44,23 +45,13 @@
       "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 15,
+          "gameweek": 12,
+          "teamId": 4,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 1,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 5,
-          "result": "win"
-        },
-        {
-          "gameweek": 8,
-          "teamId": 6,
+          "gameweek": 13,
+          "teamId": 14,
           "result": "pending"
         }
       ],
@@ -72,23 +63,13 @@
       "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
+          "gameweek": 12,
           "teamId": 17,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 1,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 15,
-          "result": "win"
-        },
-        {
-          "gameweek": 8,
-          "teamId": 6,
+          "gameweek": 13,
+          "teamId": 14,
           "result": "pending"
         }
       ],
@@ -100,17 +81,17 @@
     },
     {
       "name": "Chris Pyke",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 2,
+          "gameweek": 12,
+          "teamId": 17,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 20,
-          "result": "loss"
+          "gameweek": 13,
+          "teamId": 3,
+          "result": "pending"
         }
       ],
       "icon": "\ud83e\uddd1\u200d\ud83c\udfeb",
@@ -124,8 +105,8 @@
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 13,
+          "gameweek": 12,
+          "teamId": 10,
           "result": "loss"
         }
       ],
@@ -137,27 +118,12 @@
     },
     {
       "name": "Hub",
-      "status": "alive",
+      "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 5,
-          "result": "win"
-        },
-        {
-          "gameweek": 6,
-          "teamId": 1,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 15,
-          "result": "win"
-        },
-        {
-          "gameweek": 8,
-          "teamId": 12,
-          "result": "pending"
+          "gameweek": 12,
+          "teamId": 20,
+          "result": "loss"
         }
       ],
       "icon": "\ud83d\udc68\ud83c\udffe\u200d\u2695\ufe0f",
@@ -168,8 +134,8 @@
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 12,
+          "gameweek": 12,
+          "teamId": 15,
           "result": "loss"
         }
       ],
@@ -181,18 +147,8 @@
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 14,
-          "result": "win"
-        },
-        {
-          "gameweek": 6,
-          "teamId": 7,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 16,
+          "gameweek": 12,
+          "teamId": 12,
           "result": "loss"
         }
       ],
@@ -204,12 +160,17 @@
     },
     {
       "name": "PIG",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 19,
-          "result": "loss"
+          "gameweek": 12,
+          "teamId": 4,
+          "result": "win"
+        },
+        {
+          "gameweek": 13,
+          "teamId": 14,
+          "result": "pending"
         }
       ],
       "icon": "\ud83d\udc37",
@@ -220,17 +181,17 @@
     },
     {
       "name": "Alf Van Bronckhorst",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 5,
+          "gameweek": 12,
+          "teamId": 11,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 16,
-          "result": "loss"
+          "gameweek": 13,
+          "teamId": 19,
+          "result": "pending"
         }
       ],
       "icon": "\ud83d\ude9b",
@@ -238,12 +199,17 @@
     },
     {
       "name": "Wikles",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 20,
-          "result": "loss"
+          "gameweek": 12,
+          "teamId": 3,
+          "result": "win"
+        },
+        {
+          "gameweek": 13,
+          "teamId": 14,
+          "result": "pending"
         }
       ],
       "icon": "\u26f0\ufe0f",
@@ -254,12 +220,17 @@
     },
     {
       "name": "Brushel",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 10,
-          "result": "loss"
+          "gameweek": 12,
+          "teamId": 11,
+          "result": "win"
+        },
+        {
+          "gameweek": 13,
+          "teamId": 1,
+          "result": "pending"
         }
       ],
       "icon": "\ud83e\uddb0",
@@ -273,24 +244,15 @@
       "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 2,
+          "gameweek": 12,
+          "teamId": 13,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 1,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 6,
-          "result": "win"
-        },
-        {
-          "gameweek": 8,
-          "teamId": 6,
-          "result": "pending"
+          "gameweek": 13,
+          "teamId": 15,
+          "result": "pending",
+          "viaWheel": true
         }
       ],
       "icon": "\ud83c\udf5a",
@@ -301,12 +263,17 @@
     },
     {
       "name": "Jordan Padel",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 8,
-          "result": "loss"
+          "gameweek": 12,
+          "teamId": 19,
+          "result": "win"
+        },
+        {
+          "gameweek": 13,
+          "teamId": 14,
+          "result": "pending"
         }
       ],
       "icon": "\ud83c\udfbe",
@@ -317,8 +284,8 @@
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 8,
+          "gameweek": 12,
+          "teamId": 10,
           "result": "loss"
         }
       ],
@@ -333,22 +300,12 @@
       "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 15,
+          "gameweek": 12,
+          "teamId": 17,
           "result": "win"
         },
         {
-          "gameweek": 6,
-          "teamId": 5,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 2,
-          "result": "win"
-        },
-        {
-          "gameweek": 8,
+          "gameweek": 13,
           "teamId": 12,
           "result": "pending",
           "viaWheel": true
@@ -362,8 +319,8 @@
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 12,
+          "gameweek": 12,
+          "teamId": 5,
           "result": "loss"
         }
       ],
@@ -378,18 +335,8 @@
       "status": "out",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 5,
-          "result": "win"
-        },
-        {
-          "gameweek": 6,
-          "teamId": 1,
-          "result": "win"
-        },
-        {
-          "gameweek": 7,
-          "teamId": 13,
+          "gameweek": 12,
+          "teamId": 9,
           "result": "loss"
         }
       ],
@@ -398,12 +345,18 @@
     },
     {
       "name": "Cam",
-      "status": "out",
+      "status": "alive",
       "picks": [
         {
-          "gameweek": 5,
-          "teamId": 18,
-          "result": "loss"
+          "gameweek": 12,
+          "teamId": 19,
+          "result": "win"
+        },
+        {
+          "gameweek": 13,
+          "teamId": 8,
+          "result": "pending",
+          "viaWheel": true
         }
       ],
       "icon": "\ud83d\udd75\ufe0f",
@@ -414,7 +367,9 @@
     "5": "2026-09-18T16:30:00Z",
     "6": "2026-10-09T17:30:00Z",
     "7": "2026-10-17T10:30:00Z",
-    "8": "2026-10-23T18:00:00Z"
+    "8": "2026-10-23T18:00:00Z",
+    "12": "2026-11-27T19:00:00Z",
+    "13": "2026-12-01T19:00:00Z"
   },
   "firstGame": {
     "round": 4,
@@ -895,6 +850,418 @@
         "picks": [
           {
             "gameweek": 1,
+            "teamId": 18,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\udd75\ufe0f",
+        "charity": null
+      }
+    ]
+  },
+  "secondGame": {
+    "round": 8,
+    "players": [
+      {
+        "name": "Kony",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 18,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83c\udf85\ud83c\udffb",
+        "charity": {
+          "name": "War Child",
+          "url": "https://www.warchild.org.uk/"
+        }
+      },
+      {
+        "name": "Hayter",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 15,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 19,
+            "result": "loss"
+          }
+        ],
+        "icon": "\u26bd",
+        "charity": {
+          "name": "Gay Gooners",
+          "url": "https://www.arsenal.com/news/gay-gooners-aIddi9f8F9co"
+        }
+      },
+      {
+        "name": "Bryan",
+        "status": "alive",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 15,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 1,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 5,
+            "result": "win"
+          },
+          {
+            "gameweek": 8,
+            "teamId": 6,
+            "result": "pending"
+          }
+        ],
+        "icon": "\ud83d\udc76\ud83c\udffb",
+        "charity": null
+      },
+      {
+        "name": "Rhod",
+        "status": "alive",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 17,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 1,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 15,
+            "result": "win"
+          },
+          {
+            "gameweek": 8,
+            "teamId": 6,
+            "result": "pending"
+          }
+        ],
+        "icon": "\ud83d\udc68\ud83c\udffb\u200d\ud83e\uddb2",
+        "charity": {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/lifeandstyle/2025/jan/07/flaking-out-of-social-plans"
+        }
+      },
+      {
+        "name": "Chris Pyke",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 2,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 20,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83e\uddd1\u200d\ud83c\udfeb",
+        "charity": {
+          "name": "Gay Gooners",
+          "url": "https://www.arsenal.com/news/gay-gooners-aIddi9f8F9co"
+        }
+      },
+      {
+        "name": "Chris Gill",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 13,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\udc1f",
+        "charity": {
+          "name": "Pocketing the money for charity",
+          "url": "https://www.gamcare.org.uk/"
+        }
+      },
+      {
+        "name": "Hub",
+        "status": "alive",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 5,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 1,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 15,
+            "result": "win"
+          },
+          {
+            "gameweek": 8,
+            "teamId": 12,
+            "result": "pending"
+          }
+        ],
+        "icon": "\ud83d\udc68\ud83c\udffe\u200d\u2695\ufe0f",
+        "charity": null
+      },
+      {
+        "name": "Leicester",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 12,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\udc74\ud83c\udffb",
+        "charity": null
+      },
+      {
+        "name": "Kenny Dufter",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 14,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 7,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 16,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\udcb3",
+        "charity": {
+          "name": "GamCare",
+          "url": "https://www.gamcare.org.uk/"
+        }
+      },
+      {
+        "name": "PIG",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 19,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\udc37",
+        "charity": {
+          "name": "RSPCA",
+          "url": "https://www.rspca.org.uk/"
+        }
+      },
+      {
+        "name": "Alf Van Bronckhorst",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 5,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 16,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\ude9b",
+        "charity": null
+      },
+      {
+        "name": "Wikles",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 20,
+            "result": "loss"
+          }
+        ],
+        "icon": "\u26f0\ufe0f",
+        "charity": {
+          "name": "Life After Paralysis",
+          "url": "https://www.lifeafterparalysis.com/"
+        }
+      },
+      {
+        "name": "Brushel",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 10,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83e\uddb0",
+        "charity": {
+          "name": "Gay Gooners",
+          "url": "https://www.arsenal.com/news/gay-gooners-aIddi9f8F9co"
+        }
+      },
+      {
+        "name": "Beanie",
+        "status": "alive",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 2,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 1,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 6,
+            "result": "win"
+          },
+          {
+            "gameweek": 8,
+            "teamId": 6,
+            "result": "pending"
+          }
+        ],
+        "icon": "\ud83c\udf5a",
+        "charity": {
+          "name": "Turning Point",
+          "url": "https://www.turning-point.co.uk/"
+        }
+      },
+      {
+        "name": "Jordan Padel",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 8,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83c\udfbe",
+        "charity": null
+      },
+      {
+        "name": "Matt Coleslaw",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 8,
+            "result": "loss"
+          }
+        ],
+        "icon": "\u2615\ufe0f",
+        "charity": {
+          "name": "Save the Children",
+          "url": "https://www.savethechildren.org.uk/"
+        }
+      },
+      {
+        "name": "Mezzy T",
+        "status": "alive",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 15,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 5,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 2,
+            "result": "win"
+          },
+          {
+            "gameweek": 8,
+            "teamId": 12,
+            "result": "pending",
+            "viaWheel": true
+          }
+        ],
+        "icon": "\ud83c\udf7a",
+        "charity": null
+      },
+      {
+        "name": "Tom Davies",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 12,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83c\udde6\ud83c\uddfa",
+        "charity": {
+          "name": "Gay Gooners",
+          "url": "https://www.arsenal.com/news/gay-gooners-aIddi9f8F9co"
+        }
+      },
+      {
+        "name": "Tom Mahon",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
+            "teamId": 5,
+            "result": "win"
+          },
+          {
+            "gameweek": 6,
+            "teamId": 1,
+            "result": "win"
+          },
+          {
+            "gameweek": 7,
+            "teamId": 13,
+            "result": "loss"
+          }
+        ],
+        "icon": "\ud83d\udcf7",
+        "charity": null
+      },
+      {
+        "name": "Cam",
+        "status": "out",
+        "picks": [
+          {
+            "gameweek": 5,
             "teamId": 18,
             "result": "loss"
           }
